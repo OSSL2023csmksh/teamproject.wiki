@@ -22,7 +22,7 @@
 
 
 # 2. 협업
- * [개발일지](https://github.com/OSSL2023csmksh/teamproject/assets/89427936/1f15d8d6-cec7-498a-bbeb-c40672d00d14)
+ * [개발일지](https://github.com/OSSL2023csmksh/teamproject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
  * 프로젝트 참여자
    - 21800818 최승문
    - 21900131 김승혁
