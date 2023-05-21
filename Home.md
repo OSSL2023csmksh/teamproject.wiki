@@ -16,6 +16,6 @@
  * [프로젝트 참여자](https://github.com/OSSL2023csmksh/teamproject/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
  
 
-# 3. 회고
- * 회고
+# 3. 디자인
+* [이미지](https://github.com/OSSL2023csmksh/teamproject/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80)
 
