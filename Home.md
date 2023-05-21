@@ -1,4 +1,5 @@
-# Welcome to the teamproject wiki!
+# Welcome to the statistics of baseball!
+![](https://cdn.pixabay.com/photo/2014/10/03/20/34/iphone-472197_1280.jpg)
 
 # 목차
 
