@@ -1,5 +1,7 @@
 # Welcome to the statistics of baseball!
-![](https://cdn.pixabay.com/photo/2014/10/03/20/34/iphone-472197_1280.jpg)
+
+![image](https://github.com/OSSL2023csmksh/teamproject/assets/89427936/fd9be60b-faf5-4600-900b-8871c56d37a7)
+
 
 # 목차
 
