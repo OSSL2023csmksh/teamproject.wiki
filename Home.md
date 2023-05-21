@@ -22,7 +22,7 @@
 
 
 # 2. 협업
- * [개발일지](https://www.flaticon.com/kr/free-icon/calendar_1582043)
+ * [개발일지](https://github.com/OSSL2023csmksh/teamproject/assets/89427936/1f15d8d6-cec7-498a-bbeb-c40672d00d14)
  * 프로젝트 참여자
    - 21800818 최승문
    - 21900131 김승혁
