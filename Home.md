@@ -1,7 +1,7 @@
 # Welcome to the statistics of baseball!
 
 ![image](https://github.com/OSSL2023csmksh/teamproject/assets/89427936/fd9be60b-faf5-4600-900b-8871c56d37a7)
-
+## 선수들의 순위를 알 수 있어요
 
 # 목차
 
