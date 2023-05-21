@@ -22,7 +22,7 @@
 
 
 # 2. 협업
- * 개발일지
+ * [개발일지](https://www.flaticon.com/kr/free-icon/calendar_1582043)
  * 프로젝트 참여자
    - 21800818 최승문
    - 21900131 김승혁
